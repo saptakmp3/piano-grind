@@ -1,6 +1,6 @@
 /* Piano Grind service worker: offline app shell + Web Push.
    Bump CACHE on every deploy so installed copies pick up the new index.html. */
-const CACHE = 'piano-grind-v34';
+const CACHE = 'piano-grind-v35';
 const SHELL = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png',
